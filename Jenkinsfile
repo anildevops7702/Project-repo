@@ -11,7 +11,7 @@ pipeline {
         stage('Checkout') {
             steps {
                 echo "✅ Checking out source code from GitHub (main branch)..."
-                git branch: 'main', url: 'https://github.com/anildevops7702/docker-project.git'
+                git branch: 'main', url: 'https://github.com/anildevops7702/Project-repo.git'
                 sh 'ls -l'
             }
         }
